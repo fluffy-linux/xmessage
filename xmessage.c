@@ -349,6 +349,11 @@ main (int argc, char *argv[])
 	}
 	message_len = len;
     } else {
+	fputs("Unknown argument(s):", stderr);
+	for (int n = 1; n < argc; n++) {
+	    fprintf(stderr, " %s", argv[n]);
+	}
+	fputs("\n\n", stderr);
 	usage(stderr);
 	exit(1);
     }
