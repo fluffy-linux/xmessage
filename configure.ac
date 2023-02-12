@@ -37,6 +37,9 @@ m4_ifndef([XORG_MACROS_VERSION],
 XORG_MACROS_VERSION(1.8)
 XORG_DEFAULT_OPTIONS
 
+# Checks for typedefs, structures, and compiler characteristics.
+AC_SYS_LARGEFILE
+
 # Checks for pkg-config packages
 PKG_CHECK_MODULES(XMESSAGE, xaw7)
 
