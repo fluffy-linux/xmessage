@@ -1,5 +1,5 @@
 .\"
-.TH XMESSAGE 1 __xorgversion__
+.TH XMESSAGE 1 2023-02-11 __xorgversion__
 .SH NAME
 xmessage \- display a message or query in a window (X-based /bin/echo)
 .SH SYNOPSIS
@@ -187,7 +187,6 @@ so this value should not be used with a button.
 .BR X (__miscmansuffix__),
 .BR echo (__appmansuffix__),
 .BR cat (__appmansuffix__)
-.br
 .SH AUTHORS
 Chris Peterson, MIT Project Athena
 .br
